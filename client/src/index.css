@@ -1,0 +1,87 @@
+/* frontend/src/pages/Login.css */
+
+/* 1. Page Background */
+.login-page-simple {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  /* Hard-code the dark purple background */
+  background-color: #1A1231; 
+  
+  /* Subtle glow effect from the reference image */
+  background-image: radial-gradient(circle at top left, rgba(58, 28, 113, 0.4) 0%, transparent 40%),
+                    radial-gradient(circle at bottom right, rgba(95, 46, 138, 0.4) 0%, transparent 40%);
+  background-blend-mode: screen; 
+}
+
+/* 2. Card Styling (the login box) */
+.login-page-simple .card {
+  width: 30rem;
+  
+  /* Hard-code the dark card color */
+  background-color: #261D41; 
+  
+  border: 1px solid #3A1C71; /* Subtle border */
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  
+  /* Make all text inside the card light */
+  color: #E0E0E0; 
+}
+
+/* 3. Text (Titles and Labels) */
+.login-page-simple .card-title {
+  color: #E0E0E0;
+}
+.login-page-simple .form-label {
+  color: #E0E0E0; 
+}
+
+/* 4. Form Inputs */
+.login-page-simple .form-control {
+  background-color: #3B2E5D; /* Darker background for inputs */
+  border: 1px solid #5F2E8A;
+  color: #E0E0E0; /* Light text for input */
+}
+
+.login-page-simple .form-control::placeholder {
+  color: #A0AEC0;
+}
+
+.login-page-simple .form-control:focus {
+  background-color: #3B2E5D;
+  border-color: #8338EC; /* Highlight with purple on focus */
+  box-shadow: 0 0 0 0.25rem rgba(131, 56, 236, 0.25);
+  color: #E0E0E0;
+}
+
+/* 5. Gradient Button */
+.gradient-button {
+  /* Hard-code the purple gradient */
+  background: linear-gradient(90deg, #8338EC 0%, #3A1C71 100%) !important;
+  
+  border: none !important;
+  color: #FFFFFF !important;
+  font-weight: 600;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 5px 15px rgba(131, 56, 236, 0.4);
+  transition: all 0.2s ease-in-out;
+}
+
+.gradient-button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* 6. Link Text */
+.login-page-simple .signup-link {
+  color: #8338EC; /* Purple link color */
+  text-decoration: none;
+  font-weight: 500;
+}
+.login-page-simple .signup-link:hover {
+  text-decoration: underline;
+}

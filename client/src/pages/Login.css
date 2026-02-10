@@ -1,0 +1,98 @@
+/* frontend/src/pages/Login.css */
+
+/* 1. Page Background */
+.login-page-simple {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1A1231; 
+  background-image: radial-gradient(circle at top left, rgba(58, 28, 113, 0.4) 0%, transparent 40%),
+                    radial-gradient(circle at bottom right, rgba(95, 46, 138, 0.4) 0%, transparent 40%);
+  background-blend-mode: screen; 
+}
+
+/* 2. Card Styling (the login box) */
+.login-page-simple .card {
+  width: 30rem;
+  background-color: #261D41; 
+  border: 1px solid #3A1C71; 
+  border-radius: 1rem;
+  box-shadow: none;
+  color: #E0E0E0; 
+}
+
+/* 3. Text (Titles and Labels) */
+.login-page-simple .card-title {
+  color: #E0E0E0;
+}
+.login-page-simple .form-label {
+  color: #E0E0E0; 
+}
+
+/* 4. Form Inputs */
+.login-page-simple .form-control {
+  background-color: #3B2E5D; 
+  border: 1px solid #5F2E8A;
+  color: #E0E0E0; 
+}
+.login-page-simple .form-control::placeholder {
+  color: #A0AEC0;
+}
+.login-page-simple .form-control:focus {
+  background-color: #3B2E5D;
+  border-color: #8338EC; 
+  box-shadow: 0 0 0 0.25rem rgba(131, 56, 236, 0.25);
+  color: #E0E0E0;
+}
+
+/* 5. Gradient Button (FIXED) */
+.gradient-button,
+.btn.gradient-button { /* Increased specificity */
+  background: linear-gradient(90deg, #8338EC 0%, #3A1C71 100%) !important;
+  border: none !important;
+  color: #FFFFFF !important;
+  font-weight: 600;
+  padding: 0.75rem 1.25rem;
+  
+  /* Make it pill-shaped like the image */
+  border-radius: 50px !important; 
+  
+  /* This is the subtle shadow from your reference image */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+  
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.gradient-button:hover,
+.btn.gradient-button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px); /* A slight lift on hover */
+  /* Keep shadow on hover */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* --- THIS IS THE CRITICAL FIX --- */
+/* This removes the "blur" (Bootstrap's focus shadow) from ALL states */
+.gradient-button:focus,
+.gradient-button:active,
+.gradient-button:focus-visible,
+.btn.gradient-button:focus,
+.btn.gradient-button:active,
+.btn.gradient-button:focus-visible {
+  outline: none !important;
+  /* Re-apply ONLY our shadow, removing Bootstrap's */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2) !important; 
+}
+/* ---------------------------------- */
+
+
+/* 6. Link Text */
+.login-page-simple .signup-link {
+  color: #8338EC; 
+  text-decoration: none;
+  font-weight: 500;
+}
+.login-page-simple .signup-link:hover {
+  text-decoration: underline;
+}

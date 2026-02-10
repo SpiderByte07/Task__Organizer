@@ -1,0 +1,86 @@
+/* App.css */
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+main {
+  flex-grow: 1;
+}
+/* ... (other .card, .card-body styles) ... */
+
+/* Light mode gradient (Blue) */
+.navbar-gradient {
+  background: linear-gradient(90deg, #00C4FF 0%, #3A7BFD 100%) !important;
+}
+
+/* Dark mode gradient (Purple-to-Pink) */
+[data-bs-theme="dark"] .navbar-gradient {
+  background: linear-gradient(90deg, #8338EC 0%, #E91E63 100%) !important;
+}
+
+/* ... (your .welcome-banner styles) ... */
+
+
+/* --- STYLES FOR THE SEARCH BAR (NEW APPROACH) --- */
+
+.search-bar-wrapper {
+  position: relative; 
+  width: 100%;
+}
+
+/* Base styles for both search inputs */
+.search-input-base {
+  padding-left: 40px !important; 
+  border-radius: 12px !important; 
+  box-shadow: none !important; 
+  transition: all 0.2s ease;
+}
+
+/* Base styles for both icons */
+.search-icon-base {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+/* --- LIGHT MODE STYLES --- */
+.search-icon-light {
+  color: #999; /* Gray icon */
+}
+
+.search-input-light {
+  border: 1px solid #00F0FF !important; /* Cyan border */
+  background-color: #FFFFFF !important; /* Force white background */
+  color: #11151C !important; /* Force dark text */
+}
+.search-input-light:focus {
+  border-color: #00F0FF !important;
+  box-shadow: 0 0 8px rgba(0, 240, 255, 0.5) !important; 
+}
+.search-input-light::placeholder {
+  color: #888; /* Gray placeholder */
+  opacity: 1;
+}
+
+/* --- DARK MODE STYLES --- */
+.search-icon-dark {
+  color: var(--color-text-secondary); /* Light Gray */
+}
+
+.search-input-dark {
+  border: 1px solid var(--color-surface) !important; /* Dark navy border */
+  background-color: var(--color-surface) !impor
+  color: var(--color-text-primary) !important; /* Light text */
+}
+.search-input-dark:focus {
+  border-color: var(--color-text-secondary) !important; 
+  box-shadow: 0 0 8px rgba(160, 174, 192, 0.3) !important; /* Muted glow */
+}
+.search-input-dark::placeholder {
+  color: var(--color-text-secondary); /* Light Gray */
+  opacity: 1;
+}
